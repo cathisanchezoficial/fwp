@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cuéntame qué te gustaría aprender y cómo te gustaría empezar con el equipo FWP.">
+    <title>Postula al equipo de Cathi | FWP Chile</title>
+    <link rel="icon" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/postulacion/form.css">
+    <script src="/postulacion/form.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <div class="top">
+        <a class="brand" href="/">Cathi Sánchez <span>FWP Chile</span></a>
+        <a class="back" href="/#distribuidor">Volver al catálogo</a>
+      </div>
+      <div class="layout">
+        <section class="intro" aria-labelledby="postulacion-titulo">
+          <h1 id="postulacion-titulo">Postula al <em>equipo de Cathi</em></h1>
+          <p>Si te gustaría aprender a recomendar productos de bienestar y crecer junto a otras mujeres, cuéntame un poco de ti y cómo te gustaría empezar.</p>
+          <p>Reviso cada postulación personalmente. Si podemos dar el siguiente paso juntas, te escribiré por WhatsApp para conversar.</p>
+        </section>
+        <form class="form" method="post" data-whatsapp="https://wa.me/56934051706">
+          <div class="fields">
+            <label>
+              ¿Cuál es tu nombre y apellido?
+              <input name="nombre" autocomplete="name" maxlength="100" pattern=".*\S.*" data-message-label="Nombre" required>
+            </label>
+            <label>
+              ¿Cuál es tu número de WhatsApp con código de país?
+              <input name="whatsapp" type="tel" autocomplete="tel" placeholder="+56 9 1234 5678" pattern="\+(?:[0-9][ ]*){7,15}" data-message-label="WhatsApp" required>
+            </label>
+            <label>
+              ¿En qué ciudad y país vives?
+              <input name="ubicacion" maxlength="100" pattern=".*\S.*" data-message-label="Ciudad y país" required>
+            </label>
+            <label>
+              ¿Tienes 18 años o más?
+              <select name="edad" data-message-label="¿Tengo 18 años o más?" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Sí</option>
+                <option>No</option>
+              </select>
+            </label>
+            <label class="full">
+              ¿Qué te llamó la atención de formar parte del equipo? <span class="optional">(opcional)</span>
+              <textarea name="motivacion" rows="3" maxlength="500" data-message-label="Qué me llamó la atención"></textarea>
+            </label>
+            <label class="full">
+              ¿Qué te gustaría aprender si decides empezar con nosotras?
+              <select name="aprendizaje" data-message-label="Qué me gustaría aprender" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Conocer mejor los productos</option>
+                <option>Aprender a recomendarlos</option>
+                <option>Ganar confianza para conversar con clientes</option>
+                <option>Todavía estoy explorando</option>
+              </select>
+            </label>
+            <label class="full">
+              ¿Qué es lo que más valoras al trabajar en equipo?
+              <select name="equipo" data-message-label="Qué valoro del trabajo en equipo" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Compartir ideas y experiencias</option>
+                <option>Aprender unas de otras</option>
+                <option>Apoyarnos cuando surjan dudas</option>
+                <option>Otra cosa</option>
+              </select>
+            </label>
+            <label class="full">
+              ¿Cómo te gustaría empezar?
+              <select name="inicio" data-message-label="Cómo me gustaría empezar" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Con una conversación para conocer la oportunidad</option>
+                <option>Aprendiendo a mi ritmo</option>
+                <option>Participando desde el inicio en las actividades del equipo</option>
+                <option>Todavía no estoy segura</option>
+              </select>
+            </label>
+            <label class="full">
+              ¿Ya tienes un código de FWP o te invitó antes otro embajador?
+              <select name="vinculo" data-message-label="Vínculo previo con FWP" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Tengo un código</option>
+                <option>Me invitó otro embajador</option>
+                <option>Ambas</option>
+                <option>Ninguna</option>
+                <option>No estoy segura</option>
+              </select>
+            </label>
+          </div>
+          <div class="actions">
+            <p id="envio-whatsapp">Se abrirá WhatsApp con tus respuestas. Ahí podrás revisarlas y tocar «Enviar» para que me lleguen.</p>
+            <button type="submit" aria-describedby="envio-whatsapp" disabled>Continuar a WhatsApp</button>
+            <p role="status" id="whatsapp-alternativo" hidden>Si WhatsApp no se abrió, <a target="_blank" rel="noopener noreferrer">ábrelo aquí</a>.</p>
+            <noscript><p>Activa JavaScript para preparar el mensaje con tus respuestas.</p></noscript>
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

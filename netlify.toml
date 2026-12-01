@@ -1,5 +1,5 @@
 [build]
-  command = "zip -s 0 fwp-netlify.zip --out fwp-source.zip && unzip -q fwp-source.zip -d site && patch --batch -p1 -d site -i \"$PWD/patches/postulacion-link.patch\" && cd site && npm install && npm run build"
+  command = "zip -s 0 fwp-netlify.zip --out fwp-source.zip && unzip -q fwp-source.zip -d site && patch --batch -p1 -d site -i \"$PWD/patches/postulacion-link.patch\" && cp -R postulacion site/public/ && cd site && npm install && npm run build"
   publish = "site/dist"
 
 [build.environment]
@@ -16,17 +16,6 @@
   to = "https://club-activa-24.aurabienestar-cl.chatgpt.site/calculadora/:splat"
   status = 200
   force = true
-
-[[redirects]]
-  from = "/postulacion"
-  to = "https://cathi-fwp-chile.aurabienestar-cl.chatgpt.site/postulacion"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/_next/static/*"
-  to = "https://cathi-fwp-chile.aurabienestar-cl.chatgpt.site/_next/static/:splat"
-  status = 200
 
 [[redirects]]
   from = "/*"
