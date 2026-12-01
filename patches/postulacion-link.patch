@@ -1,0 +1,13 @@
+diff --git a/App.tsx b/App.tsx
+--- a/App.tsx
++++ b/App.tsx
+@@ -643,6 +643,9 @@
+               >
+                 Ver precios de distribuidor <MessageCircle size={18} />
+               </a>
++              <a className="primary" href="/postulacion/">
++                Postular al equipo
++              </a>
+             </div>
+           </div>
+         </section>
